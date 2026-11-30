@@ -3,9 +3,8 @@
 ## 1. Equipe e Escopo Inicial
 
 - **Integrantes do grupo:**
-  - [Integrante 1]
-  - [Integrante 2]
-  - [Integrante 3]
+  - Grazielli Diniz
+  - Maria Eduarda Soares
 
 - **Tema escolhido:** Sistema de Clínica Médica (foco no cadastro de pacientes e médicos, agendamento de consultas e registro de pagamentos).
 
@@ -42,7 +41,7 @@
                               ▼
                             (1)
                          [PAGAMENTO]
-
+```
 ## 5. Reflexão: Escolha do SGBD vs. Preferência da Equipe
 
 A escolha entre um banco de dados relacional (como PostgreSQL) e um NoSQL (como MongoDB) deve ser baseada nas necessidades reais do sistema — como o formato dos dados, a forma como serão consultados e o nível de consistência exigido — e não apenas na preferência ou familiaridade da equipe.
