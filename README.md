@@ -42,3 +42,9 @@
                               ▼
                             (1)
                          [PAGAMENTO]
+
+## 5. Reflexão: Escolha do SGBD vs. Preferência da Equipe
+
+A escolha entre um banco de dados relacional (como PostgreSQL) e um NoSQL (como MongoDB) deve ser baseada nas necessidades reais do sistema — como o formato dos dados, a forma como serão consultados e o nível de consistência exigido — e não apenas na preferência ou familiaridade da equipe.
+
+Quando uma escolha errada é feita no início do projeto, os problemas aparecem conforme o sistema cresce: surgem gargalos de lentidão nas consultas, dificuldade para manter a integridade dos dados, retrabalho pesado para refazer a modelagem e custos desnecessários de infraestrutura.
