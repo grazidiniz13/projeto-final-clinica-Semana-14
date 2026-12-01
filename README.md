@@ -32,15 +32,11 @@
 - **Justificativa:** Escolhemos o PostgreSQL porque o sistema de clínica médica trabalha com dados estruturados e altamente relacionados entre si (pacientes, médicos, consultas e pagamentos), onde a integridade referencial (chaves estrangeiras) e as transações ACID são essenciais para evitar agendamentos inconsistentes e garantir que valores de consultas e pagamentos não sejam perdidos ou corrompidos.
 
 ## 4. Diagrama de Entidade-Relacionamento (DER)
-
-```text
-[PACIENTE] (1) ──────< (N) [CONSULTA] (N) >────── (1) [MEDICO]
-                              │
-                             (1)
-                              │
-                              ▼
-                            (1)
-                         [PAGAMENTO]
+```mermaid
+erDiagram
+    PACIENTE ||--o{ CONSULTA : agenda
+    MEDICO ||--o{ CONSULTA : atende
+    CONSULTA ||--o| PAGAMENTO : gera
 ```
 ## 5. Reflexão: Escolha do SGBD vs. Preferência da Equipe
 
